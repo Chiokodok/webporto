@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UDINUS - Universitas Dian Nuswantoro</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --primary-color: #003366;
+      --accent-color: #ffb400;
+    }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f5f7fa;
+    }
+    .navbar {
+      background-color: var(--primary-color);
+    }
+    .navbar-brand, .nav-link {
+      color: white !important;
+    }
+    .btn-udinus {
+      background-color: var(--accent-color);
+      color: var(--primary-color);
+      font-weight: 600;
+    }
+    .btn-udinus:hover {
+      background-color: #ffca3a;
+      color: var(--primary-color);
+    }
+    .hero {
+      background: linear-gradient(180deg, var(--primary-color), #064a83);
+      color: white;
+      padding: 80px 0;
+    }
+    .hero h1 span {
+      color: var(--accent-color);
+    }
+    footer {
+      background-color: #071a2b;
+      color: #dbeeff;
+      padding: 30px 0;
+    }
+    .footer-link a {
+      color: #dbeeff;
+      text-decoration: none;
+    }
+    .footer-link a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center" href="#">
+        <img src="https://alumni-v2.dinus.ac.id/wp-content/uploads/sites/54/2023/01/Logo-Udinus-Official-02-1-980x980.png" alt="Logo UDINUS" width="45" class="me-2">
+        UDINUS
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">Tentang</a></li>
+          <li class="nav-item"><a class="nav-link" href="#programs">Program Studi</a></li>
+          <li class="nav-item"><a class="nav-link" href="#admission">Pendaftaran</a></li>
+          <li class="nav-item"><a class="nav-link" href="#campus">Kampus</a></li>
+          <li class="nav-item"><a class="btn btn-udinus ms-lg-3" href="#contact">Hubungi</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero text-center text-lg-start">
+    <div class="container d-flex flex-column flex-lg-row align-items-center justify-content-between">
+      <div class="col-lg-6">
+        <h1 class="fw-bold mb-3">Universitas Dian Nuswantoro<br><span>Maju • Kreatif • Berwawasan</span></h1>
+        <p class="lead">UDINUS berkomitmen mencetak generasi unggul dalam teknologi, bisnis, dan kreativitas. Situs ini contoh tampilan web kampus responsif berbasis Bootstrap.</p>
+        <a href="#admission" class="btn btn-udinus btn-lg mt-2">Daftar Sekarang</a>
+      </div>
+      <div class="col-lg-5 mt-4 mt-lg-0 text-center">
+        <img src="https://1.bp.blogspot.com/-5dqE0iugpnU/XTYFFM4dPHI/AAAAAAAAAJo/_7et8d5rjmM-Qia5GmANMLaAW2CU9hEUQCLcBGAs/s1600/udinus1.jpg" class="img-fluid rounded shadow" alt="Kampus UDINUS">
+      </div>
+    </div>
+  </section>
+
+  <!-- Tentang -->
+  <section id="about" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4 text-primary">Tentang UDINUS</h2>
+      <p class="text-center mb-4">Universitas Dian Nuswantoro (UDINUS) adalah perguruan tinggi swasta unggulan di Semarang yang berfokus pada pendidikan teknologi, bisnis, dan seni kreatif.</p>
+
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title text-primary">Visi</h5>
+              <p class="card-text">Menjadi universitas unggul di bidang pendidikan, penelitian, dan pengabdian masyarakat untuk menciptakan lulusan berdaya saing global.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title text-primary">Misi</h5>
+              <ul>
+                <li>Menyelenggarakan pendidikan berkualitas berbasis teknologi.</li>
+                <li>Mengembangkan penelitian dan inovasi.</li>
+                <li>Menguatkan kerja sama dengan industri dan masyarakat.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Program Studi -->
+  <section id="programs" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4 text-primary">Program Studi Unggulan</h2>
+      <div class="row g-4">
+        <div class="col-md-3">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Teknik Informatika</h5>
+              <p class="card-text">Fokus pada pemrograman, AI, sistem informasi, mobile, dan web development.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Desain Komunikasi Visual</h5>
+              <p class="card-text">Kreativitas dalam desain grafis, multimedia, dan animasi digital.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Manajemen</h5>
+              <p class="card-text">Pendidikan bisnis dan kewirausahaan dengan pendekatan modern.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Teknik Elektro</h5>
+              <p class="card-text">Spesialisasi elektronika, sistem kendali, dan teknologi IoT.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pendaftaran -->
+  <section id="admission" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4 text-primary">Panduan Pendaftaran</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <ol class="list-group list-group-numbered shadow-sm">
+            <li class="list-group-item">Isi formulir pendaftaran secara online di situs resmi UDINUS.</li>
+            <li class="list-group-item">Unggah berkas seperti ijazah, pas foto, dan identitas diri.</li>
+            <li class="list-group-item">Lakukan pembayaran biaya pendaftaran sesuai petunjuk.</li>
+            <li class="list-group-item">Ikuti seleksi dan pengumuman penerimaan.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kampus -->
+  <section id="campus" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4 text-primary">Kehidupan Kampus</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Organisasi Mahasiswa</h5>
+              <p class="card-text">Berbagai UKM dan komunitas kreatif untuk mengembangkan minat dan bakat mahasiswa.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Fasilitas Kampus</h5>
+              <p class="card-text">Ruang kelas modern, laboratorium, studio desain, dan perpustakaan digital.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Karir dan Magang</h5>
+              <p class="card-text">Kerja sama dengan industri dalam program magang dan rekrutmen lulusan.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4 text-primary">Hubungi Kami</h2>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <form>
+            <div class="mb-3">
+              <label class="form-label">Nama</label>
+              <input type="text" class="form-control" placeholder="Nama lengkap">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control" placeholder="email@contoh.com">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Pesan</label>
+              <textarea class="form-control" rows="4" placeholder="Tulis pesan..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-udinus">Kirim Pesan</button>
+          </form>
+        </div>
+        <div class="col-md-6">
+          <h5>Alamat Kampus</h5>
+          <p>Jl. Imam Bonjol No. 207, Semarang, Jawa Tengah</p>
+          <p><strong>Telepon:</strong> (024) 3517261</p>
+          <p><strong>Email:</strong> info@dinus.ac.id</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center">
+    <div class="container">
+      <p class="mb-1">&copy; <span id="year"></span> Universitas Dian Nuswantoro</p>
+      <div class="footer-link">
+        <a href="#">Facebook</a> • 
+        <a href="#">Instagram</a> • 
+        <a href="#">Twitter</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio Pribadi | Raihanzh</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="bg-[#0a0f1f] text-white scroll-pt-20">
+
+  <!-- NAVBAR -->
+  <nav class="fixed top-0 w-full bg-[#0f1629]/80 backdrop-blur-sm shadow-md z-50">
+    <div class="max-w-6xl mx-auto flex justify-between items-center p-4">
+      <h1 class="text-xl font-bold tracking-wide">Raihanzh</h1>
+      
+      <!-- DESKTOP MENU -->
+      <ul class="hidden md:flex gap-6 font-medium">
+      <li><a href="#profile" class="hover:text-[#00eaff]">Profile</a></li>
+      <li><a href="#projects" class="hover:text-[#00eaff]">Projects</a></li>
+      <li><a href="#contact" class="hover:text-[#00eaff]">Contact</a></li>
+      </ul>
+
+      <!-- MOBILE TOGGLE BUTTON -->
+      <button id="menu-btn" class="md:hidden text-2xl focus:outline-none">
+        ☰
+      </button>
+    </div>
+
+    <!-- MOBILE MENU -->
+    <ul id="mobile-menu" class="hidden flex-col gap-4 bg-[#0f1629] text-center py-4 font-medium md:hidden">
+    <li><a href="#profile" class="block hover:text-[#00eaff]">Profile</a></li>
+    <li><a href="#projects" class="block hover:text-[#00eaff]">Projects</a></li>
+    <li><a href="#contact" class="block hover:text-[#00eaff]">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- PROFILE SECTION -->
+<section id="profile" class="min-h-screen flex items-center justify-center text-center px-6 pt-20">
+  <div>
+    <h2 class="text-4xl md:text-6xl font-bold mb-4">
+      Halo, Saya <span class="text-[#00eaff]">Raihan Zul Hilmi</span>
+    </h2>
+    <p class="text-lg text-gray-300 max-w-xl mx-auto mb-6">
+      Seorang Mahasiswa Semester 3 Teknik Informatika, Dari Universitas Dian Nuswantoro Semarang.
+      <div class="w-full flex justify-center items-center mt-10">
+        <img src="ft2.jpg" alt="Foto Profil" class="w-[300px] max-w-full rounded-[40px]">
+      </div>
+    </p>
+
+    <h2 class="text-3xl md:text-3xl font-bold mb-4 [#00eaff] mt-10">Profile Singkat</h2>
+    <p class="text-lg text-gray-300 max-w-xl mx-auto mb-6
+    ">
+    Halo! Saya Raihan Zul Hilmi, seorang mahasiswa yang sedang berproses untuk berkembang di dunia pemrograman. 
+    Saat ini saya fokus mempelajari dasar-dasar pengembangan web seperti HTML, CSS, dan JavaScript, serta mulai mengenal framework modern seperti Tailwind CSS dan Bootstrap.
+    Saya mengikuti kelas BTNG bersama DNCC untuk memperluas wawasan, meningkatkan kemampuan teknis, dan mendapatkan pengalaman lebih dalam bidang web development.
+    </p>
+
+  </div>
+</section>
+
+
+  <!-- PORTFOLIO SECTION -->
+  <section id="projects" class="py-20 px-6">
+    <h3 class="text-3xl font-bold text-center mb-12">Project Portofolio</h3>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+      <div class="bg-[#111827] rounded-xl p-3 hover:scale-105 transition shadow-xl">
+        <a href="beranda.html" target="_blank">
+        <div class="h-40 bg-gray-700 rounded-lg mb-4"><img src="kes.png" alt="webkes" class="w-full h-full object-cover rounded-lg"></div>
+        </a>
+        <h4 class="font-bold"><a href="beranda.html" target="_blank">Sehatpedia</a></h4>
+        <p class="text-sm text-gray-400">Web edukasi kesehatan.</p>
+      </div>
+
+       <div class="bg-[#111827] rounded-xl p-3 hover:scale-105 transition shadow-xl">
+        <a href="todolist.html" target="_blank">
+        <div class="h-40 bg-gray-700 rounded-lg mb-4"><img src="todo.png" alt="todo" class="w-full h-full object-cover rounded-lg"></div>
+        </a>
+        <h4 class="font-bold"><a href="todolist.html" target="_blank">Aplikasi To-Do List Sederhana</a></h4>
+        <p class="text-sm text-gray-400">Aplikasi untuk mencatat daftar tugas harian agar lebih rapi dan teratur.</p>
+      </div>
+
+       <div class="bg-[#111827] rounded-xl p-3 hover:scale-105 transition shadow-xl">
+        <a href="kalkulator.html" target="_blank">
+        <div class="h-40 bg-gray-700 rounded-lg mb-4"><img src="kal.png" alt="kal" class="w-full h-full object-cover rounded-lg"></div>
+        </a>
+        <h4 class="font-bold"><a href="kalkulator.html" target="_blank">Aplikasi Kalkulator Sederhana</a></h4>
+        <p class="text-sm text-gray-400">Kalkulator berbasis web untuk melakukan operasi hitung dasar secara cepat dan praktis.</p>
+      </div>
+
+      <div class="bg-[#111827] rounded-xl p-3 hover:scale-105 transition shadow-xl">
+        <a href="valid.html" target="_blank">
+        <div class="h-40 bg-gray-700 rounded-lg mb-4"><img src="val.png" alt="val" class="w-full h-full object-cover rounded-lg"></div>
+        </a>
+        <h4 class="font-bold"><a href="valid.html" target="_blank">Form Validasi</a></h4>
+        <p class="text-sm text-gray-400">Form input dengan pengecekan data sebelum dikirim untuk memastikan kevalidan informasi.</p>
+      </div>
+
+      <div class="bg-[#111827] rounded-xl p-3 hover:scale-105 transition shadow-xl lg:col-span-1 lg:justify-self-center">
+
+        <a href="Homepage dinus.html" target="_blank">
+        <div class="h-40 bg-gray-700 rounded-lg mb-4"><img src="udi.png" alt="udinus" class="w-full h-full object-cover rounded-lg"></div>
+        </a>
+        <h4 class="font-bold"><a href="Homepage dinus.html" target="_blank">Web Homepage Udinus</a></h4>
+        <p class="text-sm text-gray-400">Web yang berisikan informasi tentang Udinus.</p>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- CONTACT FORM -->
+  <section id="contact" class="py-20 px-6 max-w-xl mx-auto">
+    <h3 class="text-3xl font-bold text-center mb-8">Kontak Saya</h3>
+    <form class="space-y-4">
+      <input type="text" placeholder="Nama lengkap" class="w-full p-3 rounded bg-[#111827]" />
+      <input type="email" placeholder="Email" class="w-full p-3 rounded bg-[#111827]" />
+      <textarea placeholder="Pesan" class="w-full p-3 rounded bg-[#111827]" rows="4"></textarea>
+      <button class="w-full bg-[#00eaff] py-3 rounded-full text-[#0a0f1f] font-bold hover:scale-105 transition">
+        Kirim Pesan
+      </button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-6 text-center text-gray-400">
+    © 2025 Raihanzh. All Rights Reserved.
+  </footer>
+
+  <!-- MOBILE MENU JS -->
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+
+</body>
+</html>

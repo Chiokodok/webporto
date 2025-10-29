@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Validasi</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-200 h-screen flex justify-center items-center">
+
+  <form id="form" class="bg-white p-6 rounded-xl w-full max-w-sm shadow-lg">
+    <h2 class="text-xl font-semibold mb-4 text-center">Form Validasi</h2>
+
+    <!-- Input Nama -->
+    <label class="font-medium">Nama</label>
+    <input type="text" id="nama" class="border w-full p-2 rounded mt-1 mb-2" placeholder="Masukkan nama">
+    <small id="errorNama" class="text-red-500"></small>
+
+    <!-- Input Email -->
+    <label class="font-medium">Email</label>
+    <input type="text" id="email" class="border w-full p-2 rounded mt-1 mb-2" placeholder="Masukkan email">
+    <small id="errorEmail" class="text-red-500"></small>
+
+    <!-- Input Password -->
+    <label class="font-medium">Password</label>
+    <input type="password" id="password" class="border w-full p-2 rounded mt-1 mb-2" placeholder="Masukkan password">
+    <small id="errorPassword" class="text-red-500"></small>
+
+    <button type="submit" class="bg-blue-600 w-full text-white py-2 rounded mt-4 hover:bg-blue-700 transition">
+      Submit
+    </button>
+  </form>
+
+  <script>
+    const form = document.getElementById("form");
+    const nama = document.getElementById("nama");
+    const email = document.getElementById("email");
+    const password = document.getElementById("password");
+
+    const errorNama = document.getElementById("errorNama");
+    const errorEmail = document.getElementById("errorEmail");
+    const errorPassword = document.getElementById("errorPassword");
+
+    form.addEventListener("submit", (e) => {
+      let valid = true;
+
+      // Reset error message setiap submit
+      errorNama.textContent = "";
+      errorEmail.textContent = "";
+      errorPassword.textContent = "";
+
+      // Validasi Nama
+      if (nama.value.trim() === "") {
+        errorNama.textContent = "Nama tidak boleh kosong!";
+        valid = false;
+      }
+
+      // Validasi Email sederhana
+      const emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+      if (!email.value.match(emailPattern)) {
+        errorEmail.textContent = "Format email tidak valid!";
+        valid = false;
+      }
+
+      // Validasi Password minimal 6 karakter
+      if (password.value.length < 6) {
+        errorPassword.textContent = "Password minimal 6 karakter!";
+        valid = false;
+      }
+
+      // Jika ada error, stop submit
+      if (!valid) {
+        e.preventDefault();
+      }
+    });
+  </script>
+
+</body>
+</html>

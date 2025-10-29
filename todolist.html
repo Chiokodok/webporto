@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/jpeg" href="todo.png">
+    <title>To-Do List Tailwind</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-200 h-screen flex justify-center items-center font-sans" style="background-color: oklch(21% 0.006 285.885);">
+
+<div class="bg-white p-5 rounded-xl w-80 shadow-lg">
+    <h3 class="text-center font-bold text-lg mb-4">To-Do List</h3>
+    
+    <div class="flex gap-2 mb-4">
+        <input id="taskInput" type="text" placeholder="Tambah tugas..." class="border p-2 rounded w-full">
+        <button onclick="addTask()" 
+            class="bg-blue-500 text-white px-3 py-2 rounded hover:bg-blue-600 transition">
+            +
+        </button>
+    </div>
+
+    <ul id="taskList" class="space-y-2"></ul>
+</div>
+
+<script>
+function addTask() {
+    let input = document.getElementById("taskInput");
+    let task = input.value.trim();
+
+    if(task === "") {
+        alert("Isi dulu tugasnya!");
+        return;
+    }
+
+    let li = document.createElement("li");
+    li.className = "bg-blue-100 flex justify-between p-2 rounded";
+
+    li.innerHTML = `
+        <span>${task}</span>
+        <button onclick="this.parentElement.remove()" 
+        class="bg-red-500 text-white px-2 py-1 rounded text-sm">X</button>
+    `;
+
+    document.getElementById("taskList").appendChild(li);
+    input.value = "";
+}
+</script>
+
+</body>
+</html>
